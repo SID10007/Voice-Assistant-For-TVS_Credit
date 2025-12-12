@@ -1,0 +1,22 @@
+# Core dependencies
+python-dotenv>=1.0.0
+pandas>=2.0.0
+
+# Gradio for UI
+gradio>=4.0.0
+
+# Groq API for Whisper transcription
+groq>=0.4.0
+
+# Google Cloud Services
+google-cloud-translate>=3.0.0
+google-cloud-texttospeech>=2.0.0
+google-generativeai>=0.3.0
+
+# LangChain
+langchain>=0.1.0
+langchain-google-genai>=0.0.6
+
+# Pinecone for vector database
+pinecone-client>=3.0.0
+
