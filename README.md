@@ -2,6 +2,11 @@
 
 A multilingual voice assistant powered by AI that helps customers get answers to their loan-related queries for TVS Credit products. The assistant supports both English and Hindi languages, providing voice-based interactions for a seamless customer experience.
 
+## Images
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c6040f1f-baf9-43f5-a444-5291497364e2" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2fa2d2c0-9507-4496-97c2-a5513c8fb483" />
+
 ## Features
 
 - 🎤 **Voice Input**: Record and transcribe audio queries using Groq's Whisper model
