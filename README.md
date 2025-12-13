@@ -211,19 +211,3 @@ Voice Assistant/
 - Adjust Pinecone `top_k` parameter to retrieve more/fewer matches
 - Change voice settings in `text_to_speech()` function
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
-
-- TVS Credit for providing the use case
-- Groq for fast Whisper transcription
-- Google Cloud for translation and TTS services
-- Pinecone for vector database infrastructure
-- LangChain for LLM orchestration framework
-
-## Contact
-
-For questions or support, please contact your project maintainer or open an issue in the repository.
-
